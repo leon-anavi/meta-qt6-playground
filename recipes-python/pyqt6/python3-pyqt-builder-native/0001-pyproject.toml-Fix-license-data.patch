@@ -1,0 +1,42 @@
+From e88b1993023823382d93d969cfeb120431e58df9 Mon Sep 17 00:00:00 2001
+From: Leon Anavi <leon.anavi@konsulko.com>
+Date: Fri, 16 Jan 2026 16:52:35 +0000
+Subject: [PATCH] pyproject.toml: Fix license data
+
+Fix license in pyproject.toml to avoid the following errors:
+
+configuration error: project.license must be valid exactly by one
+definition (2 matches found)
+
+configuration error: project must not contain {'license-files'}
+properties
+
+Upstream-Status: Pending
+
+Signed-off-by: Leon Anavi <leon.anavi@konsulko.com>
+---
+ pyproject.toml | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+
+diff --git a/pyproject.toml b/pyproject.toml
+index 6d3f7cf..dd52a19 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -14,10 +14,12 @@ readme = "README.md"
+ urls.homepage = "https://github.com/Python-PyQt/PyQt-builder"
+ dependencies = ["packaging", "sip >=6.7, <7"]
+ requires-python = ">=3.8"
+-license = "BSD-2-Clause"
+-license-files = ["LICENSE"]
++license = { text = "BSD-2-Clause" }
+ dynamic = ["version"]
+ 
++[tool.setuptools]
++license-files = ["LICENSE"]
++
+ [[project.authors]]
+ name = "Phil Thompson"
+ email = "phil@riverbankcomputing.com"
+-- 
+2.47.3
+

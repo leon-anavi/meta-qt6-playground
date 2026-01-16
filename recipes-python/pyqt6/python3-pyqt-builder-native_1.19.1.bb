@@ -1,9 +1,9 @@
 SUMMARY = "The PEP 517 compliant PyQt build system"
 HOMEPAGE = "https://pypi.org/project/PyQt-builder/"
-LICENSE = "GPL-2.0-or-later"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=ed1d69a33480ebf4ff8a7a760826d84e"
+LICENSE = "BSD-2-Clause"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=236276327275fdb261636fb40b18d88d"
 
-SRC_URI[sha256sum] = "fce0e92346d2a4296525b7ad9f02b74ea425f26210390ae0d3e4ca08c31cf4cc"
+SRC_URI[sha256sum] = "6af6646ba29668751b039bfdced51642cb510e300796b58a4d68b7f956a024d8"
 
 inherit pypi python_setuptools_build_meta native
 
